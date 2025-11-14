@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Главная страница</title>
+</head>
+<body>
+
+<p>Форма для создания своего блога</p>
+
+<!-- Кнопка для открытия формы (без функционала, просто есть) -->
+<form action="/" method="get">
+  <button type="submit">+ Новый блог</button>
+</form>
+
+<!-- Форма для добавления нового блога -->
+<h2>Добавить новый блог</h2>
+<form action="/" method="post">
+  Заголовок<br>
+  <input type="text" name="title" required><br><br>
+
+  Описание<br>
+  <textarea name="content" style="width:300px; height:100px;"></textarea><br><br>
+
+  Автор<br>
+  <input type="text" name="author" required><br><br>
+
+  <button type="submit">Отправить</button>
+</form>
+
+</body>
+</html>
